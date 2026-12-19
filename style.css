@@ -1,0 +1,13 @@
+body {
+    margin: 0;
+}
+
+div {
+    background-color: lightblue;
+    height: 400px;
+    width: 400px;
+}
+
+/* p{
+    padding: ;
+} */
